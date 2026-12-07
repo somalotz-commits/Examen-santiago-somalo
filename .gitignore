@@ -1,0 +1,9 @@
+# No subir datos del curso ni salidas
+*.csv
+*.zip
+base_E3/
+salida*/
+datos_limpios/
+.Rhistory
+.RData
+.Rproj.user/
